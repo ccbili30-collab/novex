@@ -1,13 +1,13 @@
 {
-  "tag": "v0.3.26",
-  "version": "0.3.26",
-  "latestVersion": "0.3.26",
-  "versionCode": 326,
-  "releaseTag": "v0.3.26",
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.26/Novex-v0.3.26.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.26/Novex-v0.3.26.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.26",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.26",
-  "publishedAt": "2026-11-28T10:15:20Z",
-  "notes": "匀速平滑吐字封顶、OpenRouter Gemini exclude:true、纯全屏对话编辑、智能配置状态对齐与全套自查风险清零"
+  "tag": "v0.3.27",
+  "version": "0.3.27",
+  "releaseTag": "v0.3.27",
+  "latestVersion": "0.3.27",
+  "versionCode": 327,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.27/novex-v0.3.27.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.27/novex-v0.3.27.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.27",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.27",
+  "publishedAt": "2026-11-28T16:17:47Z",
+  "notes": "修复平板端对话页右侧露出卡兹工坊的布局问题（严格单页显示 + 禁止横向滚偏与异常缩放）"
 }
