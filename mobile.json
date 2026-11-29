@@ -1,13 +1,13 @@
 {
-  "tag": "v0.3.31",
-  "version": "0.3.31",
-  "releaseTag": "v0.3.31",
-  "latestVersion": "0.3.31",
-  "versionCode": 331,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.31/novex-v0.3.31.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.31/novex-v0.3.31.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.31",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.31",
-  "publishedAt": "2026-11-29T15:24:38Z",
-  "notes": "新增原生启动幕布与首帧柔和淡出；彻底解耦前端视图切换与沉浸式；修复世界书默认关闭条目与独立 JSON 导入"
+  "tag": "v0.3.32",
+  "version": "0.3.32",
+  "releaseTag": "v0.3.32",
+  "latestVersion": "0.3.32",
+  "versionCode": 332,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.32/novex-v0.3.32.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.32/novex-v0.3.32.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.32",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.32",
+  "publishedAt": "2026-11-29T16:34:18Z",
+  "notes": "底层存储全面加固（安卓原生 SQLite WAL 事务权威库与主框架隔离）；前端卡升级支持多文件离线包（最高 128MB 压缩包 / 256MB 解压、独立离线源与零污染握手）；模型连接新增独立的生图模型与语音模型多供应商配置；AI 回复新增语音朗读按钮并打通前端卡生图/语音桥接；单会话新增主动联系与全局免打扰时段"
 }
