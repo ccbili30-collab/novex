@@ -1,13 +1,15 @@
 {
   "tag": "v0.3.34",
-  "version": "0.3.34",
+  "version": "0.3.35",
   "releaseTag": "v0.3.34",
   "latestVersion": "0.3.34",
-  "versionCode": 334,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.34/novex-v0.3.34.apk",
+  "versionCode": 335,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.35/novex-v0.3.35.apk",
   "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.34/novex-v0.3.34.apk",
   "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.34",
   "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.34",
-  "publishedAt": "2026-11-29T17:56:59Z",
-  "notes": "卡片导入全链路反馈升级：导入大体积 .novex.zip 时实时显示传输百分比与解压安装状态，明确告知导入完成或具体失败原因，并在导入期间防重复点击"
+  "publishedAt": "2026-11-29T18:13:28.646Z",
+  "notes": "前端卡新增当前对话人设、用户身份与聊天记录自动同步上下文，配合新版小手机前端卡实现按对话独立隔离与自动带入历史。",
+  "sha256": "df39594b69156ec50d5e54b22d3ab491b27713ff1e6077de520863ce9ab5b5c3",
+  "sizeBytes": 3543643
 }
