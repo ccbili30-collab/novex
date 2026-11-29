@@ -1,13 +1,13 @@
 {
-  "tag": "v0.3.29",
-  "version": "0.3.29",
-  "releaseTag": "v0.3.29",
-  "latestVersion": "0.3.29",
-  "versionCode": 329,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.29/novex-v0.3.29.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.29/novex-v0.3.29.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.29",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.29",
-  "publishedAt": "2026-11-28T18:20:49Z",
-  "notes": "修复 Chat / Work 模式切换感知（点击切换后仅在下一轮附带一次隐藏提示，重复切换覆盖不叠加）并放开 deepseek-reasoner 工具调用"
+  "tag": "v0.3.30",
+  "version": "0.3.30",
+  "releaseTag": "v0.3.30",
+  "latestVersion": "0.3.30",
+  "versionCode": 330,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.30/novex-v0.3.30.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.30/novex-v0.3.30.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.30",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.30",
+  "publishedAt": "2026-11-29T08:41:17Z",
+  "notes": "修复流式吐字随机中途卡死与末尾突喷；修复重试偶发无响应并恢复用户/AI双侧重试按钮；解耦沉浸式与前端视图实现前端卡首帧直达"
 }
