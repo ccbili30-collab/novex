@@ -1,15 +1,15 @@
 {
   "tag": "v0.3.34",
-  "version": "0.3.35",
+  "version": "0.3.36",
   "releaseTag": "v0.3.34",
   "latestVersion": "0.3.34",
-  "versionCode": 335,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.35/novex-v0.3.35.apk",
+  "versionCode": 336,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.36/novex-v0.3.36.apk",
   "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.34/novex-v0.3.34.apk",
   "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.34",
   "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.34",
-  "publishedAt": "2026-11-29T18:13:28.646Z",
-  "notes": "前端卡新增当前对话人设、用户身份与聊天记录自动同步上下文，配合新版小手机前端卡实现按对话独立隔离与自动带入历史。",
-  "sha256": "df39594b69156ec50d5e54b22d3ab491b27713ff1e6077de520863ce9ab5b5c3",
-  "sizeBytes": 3543643
+  "publishedAt": "2026-11-30T04:05:07.878Z",
+  "notes": "修复安卓多文件前端卡 getState() 漏传对话历史与人设上下文的问题，小手机微信现可完整同步当前对话历史、角色与用户身份。",
+  "sha256": "003743bc7a2de7ea283a924af90c32f7ae8cdd2e378949ce17e36bfedb1b3bfd",
+  "sizeBytes": 3544183
 }
