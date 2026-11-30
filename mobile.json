@@ -1,15 +1,13 @@
 {
-  "tag": "v0.3.34",
-  "version": "0.3.37",
-  "releaseTag": "v0.3.34",
-  "latestVersion": "0.3.34",
-  "versionCode": 337,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.37/novex-v0.3.37.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.34/novex-v0.3.34.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.34",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.34",
-  "publishedAt": "2026-11-30T09:43:13.204Z",
-  "notes": "Codex 自检修复版：支持语音合成字节回传、远程生图内联转发、错误终态透传、会话隔离删档防误伤与安卓返回键修复。",
-  "sha256": "1044728ac02704f1173eeb1707b266718ebe16d11eadf23536e2708db90e3baf",
-  "sizeBytes": 3544703
+  "tag": "v0.3.38",
+  "version": "0.3.38",
+  "releaseTag": "v0.3.38",
+  "latestVersion": "0.3.38",
+  "versionCode": 338,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.38/novex-v0.3.38.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.38/novex-v0.3.38.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.38",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.38",
+  "publishedAt": "2026-11-30T09:51:13Z",
+  "notes": "紧急修复升级后会话丢失（SQLite 2MB大行分片读取 + 老会话宽容修复 + 自动从旧存储原地抢救）；关思考双层兜底；流式中途20秒断流检测与防重复"
 }
