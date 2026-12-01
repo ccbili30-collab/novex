@@ -1,13 +1,13 @@
 {
-  "tag": "v0.3.40",
-  "version": "0.3.40",
-  "releaseTag": "v0.3.40",
-  "latestVersion": "0.3.40",
-  "versionCode": 340,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.40/novex-v0.3.40.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.40/novex-v0.3.40.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.40",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.40",
-  "publishedAt": "2026-12-01T08:55:26Z",
-  "notes": "Work 模式新增 AI 生图工具（支持对话出图、设为卡片封面、写入前端卡 assets/ 素材库），生图请求升级安卓原生免跨域通道"
+  "tag": "v0.3.41",
+  "version": "0.3.41",
+  "releaseTag": "v0.3.41",
+  "latestVersion": "0.3.41",
+  "versionCode": 341,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.41/novex-v0.3.41.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.41/novex-v0.3.41.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.41",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.41",
+  "publishedAt": "2026-12-01T15:56:56Z",
+  "notes": "修复长对话触发 timeout 超时（移除误杀保活心跳的 20 秒看门狗，流式读写超时放宽至 90s/180s，本地库桥超时放宽至 45s）"
 }
