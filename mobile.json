@@ -1,15 +1,13 @@
 {
-  "tag": "v0.3.39",
-  "version": "0.3.39",
-  "releaseTag": "v0.3.39",
-  "latestVersion": "0.3.39",
-  "versionCode": 339,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.39/novex-v0.3.39.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.39/novex-v0.3.39.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.39",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.39",
-  "publishedAt": "2026-11-30T10:27:22.438Z",
-  "notes": "修复 v2 世界卡压缩包解析成 UUID 乱码的问题；非沉浸式前端卡改为满屏覆盖不再挤压。",
-  "sha256": "cc784a98c7625c2efef5fea050f0e9c885c3dc7e4437a46ff8849dc6c2739895",
-  "sizeBytes": 3546155
+  "tag": "v0.3.40",
+  "version": "0.3.40",
+  "releaseTag": "v0.3.40",
+  "latestVersion": "0.3.40",
+  "versionCode": 340,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.40/novex-v0.3.40.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.40/novex-v0.3.40.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.40",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.40",
+  "publishedAt": "2026-12-01T08:55:26Z",
+  "notes": "Work 模式新增 AI 生图工具（支持对话出图、设为卡片封面、写入前端卡 assets/ 素材库），生图请求升级安卓原生免跨域通道"
 }
