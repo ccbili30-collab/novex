@@ -35,6 +35,7 @@
 
 所有公告按时间倒序存放在 [`announcements/`](./announcements) 目录：
 
+- [2026-12-02 · 全新版 Novex（v0.3.41+）已全面进化：告别鱼八股，欢迎升级](./announcements/2026-12-02-升级全新版Novex通告.md)
 - [2026-10-02 · Novex 4.0.0-beta.2 预览版发布](./announcements/2026-10-02-Novex 4.0.0-beta.2 预览版发布.md)
 - [2026-10-02 · Novex 3.0.6-beta.111 预览版发布](./announcements/2026-10-02-Novex 3.0.6-beta.111 预览版发布.md)
 - [2026-10-02 · Novex 3.0.6-beta.110 预览版发布](./announcements/2026-10-02-Novex 3.0.6-beta.110 预览版发布.md)
