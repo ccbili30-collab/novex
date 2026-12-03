@@ -1,13 +1,13 @@
 {
-  "tag": "v0.3.41",
-  "version": "0.3.41",
-  "releaseTag": "v0.3.41",
-  "latestVersion": "0.3.41",
-  "versionCode": 341,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.41/novex-v0.3.41.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.41/novex-v0.3.41.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.41",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.41",
-  "publishedAt": "2026-12-01T15:56:56Z",
-  "notes": "修复长对话触发 timeout 超时（移除误杀保活心跳的 20 秒看门狗，流式读写超时放宽至 90s/180s，本地库桥超时放宽至 45s）"
+  "tag": "v0.3.42",
+  "version": "0.3.42",
+  "releaseTag": "v0.3.42",
+  "latestVersion": "0.3.42",
+  "versionCode": 342,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.42/novex-v0.3.42.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.42/novex-v0.3.42.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.42",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.42",
+  "publishedAt": "2026-12-03T09:22:24Z",
+  "notes": "根治大数据量冷启动闪退（改为逐条拉取 + largeHeap + OOM 捕获 + 渲染进程崩溃安全启动熔断）"
 }
