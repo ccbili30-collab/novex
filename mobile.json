@@ -1,13 +1,13 @@
 {
-  "tag": "v0.3.43",
-  "version": "0.3.43",
-  "releaseTag": "v0.3.43",
-  "latestVersion": "0.3.43",
-  "versionCode": 343,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.43/novex-v0.3.43.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.43/novex-v0.3.43.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.43",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.43",
-  "publishedAt": "2026-12-07T10:09:14Z",
-  "notes": "前端热路径百倍减负与大瘦身（流式/输入零主壳重渲染、按需懒挂载拆包、本地落盘跳过冗余深拷贝）+ Chat 模式用户提示词完全覆盖"
+  "tag": "v0.3.44",
+  "version": "0.3.44",
+  "releaseTag": "v0.3.44",
+  "latestVersion": "0.3.44",
+  "versionCode": 344,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.44/novex-v0.3.44.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.44/novex-v0.3.44.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.44",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.44",
+  "publishedAt": "2026-12-08T06:54:34Z",
+  "notes": "支持多对话真正并发生成：切换或新建对话不再中断上一个任务，后台静默续跑、切回无缝接管、停止按钮仅停当前会话"
 }
