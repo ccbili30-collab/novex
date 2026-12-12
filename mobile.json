@@ -1,13 +1,13 @@
 {
-  "tag": "v0.3.44",
-  "version": "0.3.44",
-  "releaseTag": "v0.3.44",
-  "latestVersion": "0.3.44",
-  "versionCode": 344,
-  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.44/novex-v0.3.44.apk",
-  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.44/novex-v0.3.44.apk",
-  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.44",
-  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.44",
-  "publishedAt": "2026-12-08T06:54:34Z",
-  "notes": "支持多对话真正并发生成：切换或新建对话不再中断上一个任务，后台静默续跑、切回无缝接管、停止按钮仅停当前会话"
+  "tag": "v0.3.49",
+  "version": "0.3.49",
+  "releaseTag": "v0.3.49",
+  "latestVersion": "0.3.49",
+  "versionCode": 349,
+  "apkUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.49/novex-v0.3.49.apk",
+  "downloadUrl": "https://github.com/ccbili30-collab/novex/releases/download/v0.3.49/novex-v0.3.49.apk",
+  "releasesUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.49",
+  "releaseUrl": "https://github.com/ccbili30-collab/novex/releases/tag/v0.3.49",
+  "publishedAt": "2026-12-12T18:44:00Z",
+  "notes": "卡面支持自由排版、配图和导出。极净现代与暖纸书卷全局可选，跟随系统明暗时保留编辑现场。旧故事可手动同步新版卡片，改进草稿保留与备份恢复。"
 }
